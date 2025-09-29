@@ -1,7 +1,7 @@
 # Financials Report: Data Normalization and Visualization with Power BI 📊💰
 
 This repository showcases the use of **Power BI** to normalize and clean financial data, followed by the creation of interactive visuals that provide insightful analysis.
-[Link to my Report](https://app.powerbi.com/groups/me/reports/7f1082d1-20f9-4017-80df-6ba1a8492cd7/a96b6575703b8aa8a121?experience=power-bi)
+[Link to my Report](https://app.powerbi.com/view?r=eyJrIjoiOTUzMjIzNDUtZGYyNS00NmRiLThiOWMtYzYxODI0ODk4YTkyIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
 ## Overview
 
 Utilizing Power BI's robust data transformation tools, we effectively cleaned and normalized financial datasets to ensure accuracy and consistency, enabling meaningful analysis and visualization.
